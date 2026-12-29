@@ -1,4 +1,4 @@
-### Hey there! 👋
+### Hey there! :bowtie:
 
 I'm [Gustavo](https://www.linkedin.com/in/gustavoribeirodamota/), a Computer Science undergraduate at UNESP based in São Paulo, Brazil.
 
